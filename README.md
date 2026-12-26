@@ -71,7 +71,16 @@ If the name isn't recognised, RustBucket says so.
 ```
 
 Sets how your name is spoken by RustBucket's voice. Spell it the way it should
-sound. Can include spaces.
+sound to an English speaker. Can include spaces.
+
+It has to be a way to say your username, or RustBucket refuses it. You can:
+
+- Change capitalisation and spacing, e.g. `tigersden` to "Tigers Den".
+- Use another spelling with the same sound, e.g. `ota` to "Ohta".
+- Write out a title, e.g. `drpepper` to "Doctor Pepper".
+- Replace digits with the letters they stand for, e.g. `m4rsh4ll` to "Marshall".
+- Leave out extra digits or letters at the end, e.g. `coolguy69` to "Cool Guy" or
+  `darkknight_dk` to "Dark Knight".
 
 ### `!coffee`, `!tea` — pour a drink
 
